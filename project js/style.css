@@ -1,0 +1,98 @@
+.h2{
+    text-align: center;
+}
+h1{
+    width: 60%;
+    background-color: rgb(80, 80, 240);
+    color: white;
+    text-align: center;
+    border: 10px ;
+    border-radius: 10px;
+    margin-left: 20%;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    width: 500px;
+    height: 300px;
+    background-color: white;
+    margin: auto;
+    border: 10px ;
+    border-radius: 10px;
+    box-shadow: 2px 2px 20px rgb(15, 15, 15);
+    text-align: center;
+}
+#btn1{
+    width: 250px;
+    height: 30px;
+    background-color:  rgb(80, 80, 240);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #e7e1e1;
+}
+#btn2{
+    width: 250px;
+    height: 30px;
+    background-color:  rgb(80, 80, 240);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+   margin-top: 10px;
+   color: white;
+}
+#btn3{
+    width: 250px;
+    height: 30px;
+    background-color: rgb(80, 80, 240);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+   margin-top: 10px;
+   color: white;
+}
+#btn4{
+    width: 250px;
+    height: 30px;
+    background-color:  rgb(80, 80, 240);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+   margin-top: 10px;
+   color: white;
+}
+button:hover{
+    background-color: rgb(79, 79, 238);
+    color: white;
+}
+#result{
+    margin-top: 20px;
+    color: rgb(13, 13, 13);
+    font-size: 20px;
+}
+#question{
+    color: rgb(7, 7, 7);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+button:focus{
+    box-shadow: 2px 2px 20px rgb(31, 172, 52);
+}
+#next-btn{
+    margin-top: 10px;
+    margin-left: 40%;
+    border: 10px;
+    background-color:  rgb(80, 80, 240);
+    width: 300px;
+    height: 50px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
